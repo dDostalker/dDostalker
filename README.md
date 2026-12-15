@@ -1,10 +1,15 @@
 <img src="assets/accesscode.png" width="100%" alt="dDostalker">
 
 <p align="center">
-  觌蕤 · <a href="https://ddostalker.github.io/">浮生若梦</a> · <a href="https://github.com/pulls?q=is%3Apr+author%3AdDostalker+is%3Amerged">Pull requests</a> · <a href="https://github.com/issues?q=is%3Aissue+author%3AdDostalker">Issues</a>
+  觌蕤 · <a href="https://ddostalker.github.io/">浮生若梦</a> · <a href="https://github.com/dDostalker?tab=repositories">公开仓库</a>
 </p>
 
-### 已合并的 PR
+<p align="center">
+  <a href="https://github.com/dDostalker?tab=overview"><img width="41%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dDostalker&amp;theme=github_dark&amp;hide_logo=true" alt="GitHub 贡献统计，包括提交、PR、Issue 和参与的仓库数"></a>
+  <a href="https://github.com/dDostalker?tab=repositories"><img width="56%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dDostalker&amp;theme=github_dark&amp;hide_logo=true" alt="按提交次数统计的主要编程语言"></a>
+</p>
+
+### 部分已合并的 PR
 
 | 项目 | PR | 改动 |
 | --- | ---: | --- |
@@ -16,7 +21,9 @@
 | rk8s | [#571](https://github.com/rk8s-dev/rk8s/pull/571) | 修复对已停止的容器执行 `compose down` 时的 panic |
 | Libra | [#59](https://github.com/libra-tools/libra/pull/59) | 支持 `rm --ignore-unmatch`，修正 `rm -f` 的删除范围 |
 
-### 我提交的 Issue
+[查看全部已合并的 PR](https://github.com/pulls?q=is%3Apr+author%3AdDostalker+is%3Amerged) · [我在其他账号和组织提交的 PR](https://github.com/pulls?q=is%3Apr+author%3AdDostalker+-user%3AdDostalker)
+
+### 部分 Issue
 
 | 项目 | Issue | 问题 |
 | --- | ---: | --- |
@@ -24,6 +31,8 @@
 | rk8s | [#577](https://github.com/rk8s-dev/rk8s/issues/577) | `rkforge ps -f` 等选项的行为与 Docker、Podman 不一致 |
 | Zed | [#52480](https://github.com/zed-industries/zed/issues/52480) | 在 Wayland 下打开大型 GIF 后编辑器崩溃 |
 | Libra | [#55](https://github.com/libra-tools/libra/issues/55) | `rm -f` 会误删未跟踪的文件 |
+
+[查看全部 Issue](https://github.com/issues?q=is%3Aissue+author%3AdDostalker)
 
 ### 调试手记
 
